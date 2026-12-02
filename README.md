@@ -1,1 +1,1 @@
-my site for my video/photo project 17studios made solely with Google Gemini PRO :)
+my site for my video/photo project 17studios made with vibe coding.:)
